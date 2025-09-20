@@ -1,0 +1,130 @@
+[
+  {
+    "projectID": 10000001,
+    "title": "Smart Home Robot",
+    "goal": 5000,
+    "deadline": "2025-12-31",
+    "day": 31,
+    "month": 12,
+    "year": 2025,
+    "recent": 0,
+    "category": "Technology",
+    "rewardTiers": [
+      {"rewardID": 1, "name": "Sticker Pack", "min": 50, "remain": "100", "pledges": []},
+      {"rewardID": 2, "name": "Mini Robot Kit", "min": 200, "remain": "50", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000002,
+    "title": "AI Art Generator",
+    "goal": 3000,
+    "deadline": "2025-11-30",
+    "day": 30,
+    "month": 11,
+    "year": 2025,
+    "recent": 0,
+    "category": "Technology",
+    "rewardTiers": [
+      {"rewardID": 3, "name": "Digital Wallpaper", "min": 30, "remain": "200", "pledges": []},
+      {"rewardID": 4, "name": "AI Print", "min": 150, "remain": "60", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000003,
+    "title": "Organic Farm Project",
+    "goal": 4000,
+    "deadline": "2025-8-15",
+    "day": 15,
+    "month": 8,
+    "year": 2025,
+    "recent": 0,
+    "category": "Agriculture",
+    "rewardTiers": [
+      {"rewardID": 5, "name": "Thank You Card", "min": 20, "remain": "150", "pledges": []},
+      {"rewardID": 6, "name": "Farm Visit", "min": 100, "remain": "40", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000004,
+    "title": "Community Library",
+    "goal": 2000,
+    "deadline": "2025-09-30",
+    "day": 30,
+    "month": 9,
+    "year": 2025,
+    "recent": 0,
+    "category": "Education",
+    "rewardTiers": [
+      {"rewardID": 7, "name": "Bookmark", "min": 10, "remain": "200", "pledges": []},
+      {"rewardID": 8, "name": "Book Package", "min": 50, "remain": "50", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000005,
+    "title": "VR Learning Game",
+    "goal": 6000,
+    "deadline": "2025-12-15",
+    "day": 15,
+    "month": 12,
+    "year": 2025,
+    "recent": 0,
+    "category": "Education",
+    "rewardTiers": [
+      {"rewardID": 9, "name": "Game Key", "min": 30, "remain": "100", "pledges": []},
+      {"rewardID": 10, "name": "Exclusive Skin", "min": 100, "remain": "50", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000006,
+    "title": "Local Music Festival",
+    "goal": 3500,
+    "deadline": "2025-11-15",
+    "day": 15,
+    "month": 11,
+    "year": 2025,
+    "recent": 0,
+    "category": "Entertainment",
+    "rewardTiers": [
+      {"rewardID": 11, "name": "Ticket", "min": 50, "remain": "150", "pledges": []},
+      {"rewardID": 12, "name": "VIP Ticket", "min": 150, "remain": "30", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000007,
+    "title": "Eco-friendly Backpack",
+    "goal": 4500,
+    "deadline": "2025-12-01",
+    "day": 1,
+    "month": 12,
+    "year": 2025,
+    "recent": 0,
+    "category": "Technology",
+    "rewardTiers": [
+      {"rewardID": 13, "name": "Sticker Pack", "min": 20, "remain": "200", "pledges": []},
+      {"rewardID": 14, "name": "Backpack", "min": 150, "remain": "50", "pledges": []}
+    ],
+    "pledges": []
+  },
+  {
+    "projectID": 10000008,
+    "title": "Student Art Exhibition",
+    "goal": 2500,
+    "deadline": "2025-10-20",
+    "day": 20,
+    "month": 10,
+    "year": 2025,
+    "recent": 0,
+    "category": "Education",
+    "rewardTiers": [
+      {"rewardID": 15, "name": "Postcard", "min": 10, "remain": "200", "pledges": []},
+      {"rewardID": 16, "name": "Art Print", "min": 50, "remain": "50", "pledges": []}
+    ],
+    "pledges": []
+  }
+]

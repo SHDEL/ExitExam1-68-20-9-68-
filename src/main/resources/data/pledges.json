@@ -1,0 +1,117 @@
+[
+  {
+    "pledgeID": 1,
+    "project": {
+      "projectID": 10000001,
+      "title": "Smart Home Robot",
+      "goal": 5000,
+      "deadline": "2025-12-31",
+      "recent": 0
+    },
+    "reward": {
+      "rewardID": 1,
+      "name": "Sticker Pack",
+      "min": 50,
+      "remain": "100"
+    },
+    "user": {
+      "userID": 1,
+      "username": "user1"
+    },
+    "time": "2025-09-20T10:00:00",
+    "amount": 50,
+    "status": "success"
+  },
+  {
+    "pledgeID": 2,
+    "project": {
+      "projectID": 10000001,
+      "title": "Smart Home Robot",
+      "goal": 5000,
+      "deadline": "2025-12-31",
+      "recent": 0
+    },
+    "reward": {
+      "rewardID": 2,
+      "name": "Mini Robot Kit",
+      "min": 200,
+      "remain": "50"
+    },
+    "user": {
+      "userID": 2,
+      "username": "user2"
+    },
+    "time": "2025-09-20T10:30:00",
+    "amount": 30,
+    "status": "success"
+  },
+  {
+    "pledgeID": 3,
+    "project": {
+      "projectID": 10000002,
+      "title": "AI Art Generator",
+      "goal": 3000,
+      "deadline": "2025-11-30",
+      "recent": 0
+    },
+    "reward": {
+      "rewardID": 3,
+      "name": "Digital Wallpaper",
+      "min": 30,
+      "remain": "200"
+    },
+    "user": {
+      "userID": 3,
+      "username": "user3"
+    },
+    "time": "2025-09-20T11:00:00",
+    "amount": 30,
+    "status": "success"
+  },
+  {
+    "pledgeID": 4,
+    "project": {
+      "projectID": 10000003,
+      "title": "Organic Farm Project",
+      "goal": 4000,
+      "deadline": "2025-10-31",
+      "recent": 0
+    },
+    "reward": {
+      "rewardID": 5,
+      "name": "Thank You Card",
+      "min": 20,
+      "remain": "150"
+    },
+    "user": {
+      "userID": 4,
+      "username": "user4"
+    },
+    "time": "2025-09-20T11:30:00",
+    "amount": 10,
+    "status": "success"
+  },
+  {
+    "pledgeID": 5,
+    "project": {
+      "projectID": 10000004,
+      "title": "Community Library",
+      "goal": 2000,
+      "deadline": "2025-09-30",
+      "recent": 0
+    },
+    "reward": {
+      "rewardID": 8,
+      "name": "Book Package",
+      "min": 50,
+      "remain": "50"
+    },
+    "user": {
+      "userID": 5,
+      "username": "user5"
+    },
+    "time": "2025-09-20T12:00:00",
+    "amount": 60,
+    "status": "success"
+  }
+]
